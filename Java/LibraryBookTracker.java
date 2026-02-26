@@ -2,7 +2,6 @@ import java.io.*;
 import java.time.LocalDateTime;
 import java.util.*;
 
-// فئة الكتاب كما هي في كودك
 class Book implements Comparable<Book> {
     String title, author, isbn;
     int copies;
