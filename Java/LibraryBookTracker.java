@@ -29,7 +29,6 @@ public class LibraryBookTracker {
 
             String filePath = args[0];
 
-            // ربط المهام بالخيوط
             FileReader fileTask = new FileReader(filePath, list);
             OperationAnalyzer opTask = new OperationAnalyzer(args[1], filePath, list);
 
